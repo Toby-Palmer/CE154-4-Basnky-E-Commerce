@@ -3,8 +3,8 @@
 
 // CHANGE THESE TO MATCH YOUR SETUP!
 $db_host = "localhost"; // Keep this the same
-$db_user = "tp25599"; // This is your essex username without @essex.ac.uk 
-$db_pass = "RF6yEnSrZ1C9v"; // This is your MySQL password which should have been emailed to you (not your Essex password)
+$db_user = // redacted due to privacy//
+$db_pass = // redacted due to privacy//
 $db_name = "ce154_" . $db_user; // This is the database name, created by appending "ce154_" to your username
 
 // Function to connect to the database
@@ -24,6 +24,5 @@ function connect(){
     return $conn;
 }
 
-// Access PHPMyAdmin here: http://csee-myweb.essex.ac.uk/phpmyadmin to manually create tables and insert data
 
 ?>
