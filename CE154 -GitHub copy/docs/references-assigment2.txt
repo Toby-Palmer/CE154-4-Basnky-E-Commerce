@@ -1,0 +1,6 @@
+PHP
+lorem ipsuem generated text - openAI
+code for header/footer PHP file , and on site navigation -- LAB06
+code for lib.php - lab07
+code for index.php and login.php - lab08
+code for basket functionality- w3schools-- https://www.w3schools.com/Php/php_sessions.asp
